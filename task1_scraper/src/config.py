@@ -15,7 +15,7 @@ HEADERS = {
 REQUEST_TIMEOUT = 10          # seconds
 MAX_RETRIES = 3
 BACKOFF_FACTOR = 1.5          # exponential wait between retries
-POLITE_DELAY = 0.5            # seconds between page requests
+POLITE_DELAY = 1.0           # seconds between page requests
 MAX_PAGES = 10                # 20 books/page -> ~200 records (exceeds 100+ requirement)
 
 OUTPUT_DIR = Path("data")
